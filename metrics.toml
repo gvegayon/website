@@ -4,43 +4,43 @@
 # npm, stars from GitHub. Everything here is a number the site displays with an
 # "as of" date; nothing here overrides papers.toml or software.toml.
 
-fetched_at = '2026-11-22T09:21:26Z'
+fetched_at = '2026-11-29T09:51:15Z'
 
 [papers.Bell2019]
 openalex = 'W2944985829'
-citations = 13
+citations = 14
 matched_by = 'doi'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.DelaHaye2019]
 openalex = 'W2974169394'
 citations = 18
 matched_by = 'doi'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.duongIncorporatingSocialDeterminants2024]
 openalex = 'W4399428687'
 citations = 0
 matched_by = 'doi'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.FabregaLacoa2013]
 openalex = 'W2053412338'
 citations = 11
 matched_by = 'doi'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.Hancean2022]
 openalex = 'W4210333629'
 citations = 2
 matched_by = 'doi'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.heCaseStudyAccessible2026]
 openalex = 'W7214111550'
 citations = 0
 matched_by = 'doi'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.johnsonBayesianGenerativeModeling2026]
 openalex = 'W7131313957'
@@ -52,105 +52,105 @@ checked_at = '2026-11-22T09:21:26Z'
 openalex = 'W7163014203'
 citations = 2
 matched_by = 'doi'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.loveCharacterizingSpatiotemporalVariation2023]
 openalex = 'W4376618107'
 citations = 2
 matched_by = 'doi'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.maryeHiddenBurdenMeasles2026]
 openalex = 'W7168361957'
 citations = 1
 matched_by = 'doi'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.meyerEpiworldRFastAgentBased2023]
 openalex = 'W4387299204'
 citations = 4
 matched_by = 'doi'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.milandoVisionEstimationInstantaneous2026]
 openalex = 'W7126110702'
 citations = 2
 matched_by = 'doi'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.mohammadiNovelApproachClassifying2025c]
 openalex = 'W4415164903'
 citations = 0
 matched_by = 'doi'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.najafzadehkhoeiMachineGeneralizeLearning2025a]
 openalex = 'W4416064184'
 citations = 1
 matched_by = 'doi'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.ouellet2022]
 openalex = 'W4282927777'
 citations = 21
 matched_by = 'doi'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.panahiVeteranPerspectivesEpilepsy2023]
 openalex = 'W4379095377'
 citations = 3
 matched_by = 'doi'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.piombo2025]
 openalex = 'W4408907310'
 citations = 1
 matched_by = 'doi'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.quintanilla2013estudio]
 openalex = 'W2237259042'
 citations = 0
 matched_by = 'title'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.'RePEc:sdp:sdpwps:57']
 openalex = 'W2261095021'
-citations = 8
+citations = 9
 matched_by = 'title'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.repetto2013impacto]
 miss = 'no-doi-no-title-match'
-checked_at = '2026-10-25T07:16:36Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.sargentAssessingDynamicsPrEP2024]
 openalex = 'W4393110855'
 citations = 5
 matched_by = 'doi'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.tanakaImaginaryNetworkMotifs2024]
 openalex = 'W4389469626'
 citations = 3
 matched_by = 'doi'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.Valente2019]
 openalex = 'W2908978639'
 citations = 15
 matched_by = 'doi'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.Valente2020]
 openalex = 'W3008609788'
-citations = 86
+citations = 89
 matched_by = 'doi'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.vegayon-geese]
 miss = 'no-doi-no-title-match'
-checked_at = '2026-10-25T07:16:36Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.vegayon-ltcf]
 miss = 'no-doi-no-title-match'
@@ -158,311 +158,311 @@ checked_at = '2026-10-04T07:45:59Z'
 
 [papers.VegaYon2019a]
 openalex = 'W2961079676'
-citations = 8
+citations = 7
 matched_by = 'doi'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.VegaYon2019b]
 openalex = 'W2956344799'
 citations = 4
 matched_by = 'doi'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.VegaYon2019c]
 openalex = 'W2973364623'
-citations = 23
+citations = 26
 matched_by = 'doi'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.vegayon2020aphylo]
 openalex = 'W3131602060'
 citations = 2
 matched_by = 'doi'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.VegaYon2021rgexf]
 openalex = 'W3191564770'
-citations = 8
+citations = 9
 matched_by = 'doi'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.vegayonDiscreteExponentialFamilyModels2022]
 openalex = 'W4308164854'
 citations = 0
 matched_by = 'doi'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.vegayonPowerMulticollinearitySmall2023a]
 openalex = 'W4387782172'
 citations = 8
 matched_by = 'doi'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.vegayonPracticalGuidelinesReflections2026]
 openalex = 'W7133185207'
 citations = 0
 matched_by = 'doi'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.visnovskyMultidrugResistantOrganism2026]
 openalex = 'W7122458533'
 citations = 0
 matched_by = 'doi'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [papers.yon2019exponential]
 openalex = 'W2941544156'
-citations = 60
+citations = 61
 matched_by = 'doi'
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [software.ABCoptim]
-cran_downloads = 96246
+cran_downloads = 96416
 cran_version = '0.15.0'
 license = 'MIT + file LICENSE'
 stars = 32
 pushed_at = '2026-10-07'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [software.aphylo]
-cran_downloads = 21436
+cran_downloads = 21597
 cran_version = '0.3-6'
 license = 'MIT + file LICENSE'
 stars = 6
 pushed_at = '2026-09-11'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [software.barry]
-cran_downloads = 3705
+cran_downloads = 3825
 cran_version = '0.3.0'
 license = 'MIT + file LICENSE'
 stars = 0
 pushed_at = '2026-10-22'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [software.defm]
-cran_downloads = 3102
+cran_downloads = 3115
 cran_version = '0.2.1.0'
 license = 'MIT + file LICENSE'
 stars = 1
 pushed_at = '2026-10-23'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [software.epicc]
 stars = 4
 pushed_at = '2026-10-29'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [software.epiworld]
 stars = 10
-pushed_at = '2026-11-20'
+pushed_at = '2026-11-24'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [software.epiworldjs]
-npm_downloads = 851
+npm_downloads = 882
 npm_version = '0.19.0-1'
 stars = 0
 pushed_at = '2026-11-19'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [software.epiworldpy]
 stars = 0
 pushed_at = '2026-11-20'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [software.epiworldR]
-cran_downloads = 18103
+cran_downloads = 18256
 cran_version = '0.14.0.0'
 license = 'MIT + file LICENSE'
 stars = 14
-pushed_at = '2026-11-20'
+pushed_at = '2026-11-23'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [software.epiworldRcalibrate]
-cran_downloads = 2260
+cran_downloads = 2352
 cran_version = '0.1.4'
 license = 'MIT + file LICENSE'
 stars = 1
-pushed_at = '2026-09-11'
+pushed_at = '2026-11-25'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [software.epiworldRShiny]
-cran_downloads = 15746
+cran_downloads = 15876
 cran_version = '0.2.3'
 license = 'MIT + file LICENSE'
 stars = 3
 pushed_at = '2026-11-18'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [software.epiworldweb]
 stars = 0
 pushed_at = '2026-09-11'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [software.ergmito]
-cran_downloads = 29469
+cran_downloads = 29602
 cran_version = '0.3-2'
 license = 'MIT + file LICENSE'
 stars = 9
 pushed_at = '2026-09-11'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [software.ergmjs]
 stars = 1
 pushed_at = '2026-10-21'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
-npm_downloads = 797
+checked_at = '2026-11-29T09:51:15Z'
+npm_downloads = 818
 npm_version = '0.4.0'
 
 [software.ergmquarto]
 stars = 0
 pushed_at = '2026-10-21'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [software.fmcmc]
-cran_downloads = 36646
+cran_downloads = 36787
 cran_version = '0.5-2'
 license = 'MIT + file LICENSE'
 stars = 16
 pushed_at = '2026-09-11'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [software.googlePublicData]
-cran_downloads = 63405
+cran_downloads = 63528
 cran_version = '0.16.1'
 license = 'MIT + file LICENSE'
 stars = 8
 pushed_at = '2026-09-11'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [software.idcup]
 stars = 0
 pushed_at = '2026-10-09'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [software.imaginarycss]
-cran_downloads = 2777
+cran_downloads = 2786
 cran_version = '0.1.0'
 license = 'MIT + file LICENSE'
 stars = 1
 pushed_at = '2026-07-23'
 archived = true
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [software.insightnetexplorer]
 stars = 1
-pushed_at = '2026-11-22'
+pushed_at = '2026-11-29'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [software.measles]
-cran_downloads = 3427
+cran_downloads = 3537
 cran_version = '0.2.0'
 license = 'MIT + file LICENSE'
 stars = 5
 pushed_at = '2026-11-20'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [software.'multigroup.vaccine']
 stars = 2
 pushed_at = '2026-10-20'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
-cran_downloads = 2589
+checked_at = '2026-11-29T09:51:15Z'
+cran_downloads = 2670
 cran_version = '0.1.2'
 license = 'MIT + file LICENSE'
 
 [software.netdiffuseR]
-cran_downloads = 62272
+cran_downloads = 62427
 cran_version = '1.25.1'
 license = 'MIT + file LICENSE'
 stars = 93
-pushed_at = '2026-11-16'
+pushed_at = '2026-11-23'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [software.netplot]
-cran_downloads = 24175
+cran_downloads = 24334
 cran_version = '0.4-0'
 license = 'MIT + file LICENSE'
 stars = 53
 pushed_at = '2026-09-11'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [software.parallel]
 stars = 138
 pushed_at = '2026-09-11'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [software.pruner]
 stars = 1
 pushed_at = '2026-09-11'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [software.pyrenew]
 stars = 30
-pushed_at = '2026-11-21'
+pushed_at = '2026-11-23'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [software.rgexf]
-cran_downloads = 659009
+cran_downloads = 659371
 cran_version = '0.17.0'
 license = 'MIT + file LICENSE'
 stars = 32
-pushed_at = '2026-11-16'
+pushed_at = '2026-11-23'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [software.slurmR]
-cran_downloads = 38709
+cran_downloads = 38831
 cran_version = '0.5-4'
 license = 'MIT + file LICENSE'
-stars = 61
+stars = 62
 pushed_at = '2026-11-19'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [software.tabulergm]
-cran_downloads = 1140
+cran_downloads = 1239
 cran_version = '0.2.0'
 license = 'MIT + file LICENSE'
 stars = 4
 pushed_at = '2026-10-07'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [software.twitterreport]
 stars = 38
 pushed_at = '2026-09-11'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
 [software.wwinference]
 stars = 34
 pushed_at = '2026-11-02'
 archived = false
-checked_at = '2026-11-22T09:21:26Z'
+checked_at = '2026-11-29T09:51:15Z'
 
