@@ -292,3 +292,19 @@ slides = 'https://gvegayon.github.io/networks-udd2024/'
 repo = 'https://github.com/gvegayon/networks-udd2024'
 keywords = ['othertalk']
 source = '20260115-networks-udd'
+
+[talk-19-other]
+entrytype = 'inproceedings'
+title = 'epiworld 1.0: contact layers, natural histories, and several diseases'
+author = 'Vega Yon, George G.'
+year = '2026'
+month = '11'
+date = '2026-11-19'
+eventtitle = 'Tools and Software Development (Scientific Computing) Team Meeting'
+host = 'ForeSITE Research Center (InsightNet)'
+location = 'Salt Lake City, Utah'
+talktype = 'talk'
+slides = 'https://gvegayon.github.io/epiworld-update-nov2026/'
+repo = 'https://github.com/gvegayon/epiworld-update-nov2026'
+abstract = 'An update on the plans for epiworld 1.0, the first major release of the agent-based modeling library. The release is a large refactoring of the source code that makes it more flexible, drawing on lessons from several years of using epiworld and from other agent-based modeling tools.'
+keywords = ['othertalk']
