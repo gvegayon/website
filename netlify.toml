@@ -1,4 +1,14 @@
 [[redirects]]
+  from = "slides/kuleuven-dec2026"
+  to = "https://gvegayon.github.io/kuleuven-dec2026/"
+  force = true
+  status = 301
+[[redirects]]
+  from = "slides/kuleuven-dec2026-ergm"
+  to = "https://gvegayon.github.io/kuleuven-dec2026/intro-ego-ergms.html"
+  force = true
+  status = 301
+[[redirects]]
   from = "kuleuven-dec2026"
   to = "https://gvegayon.github.io/kuleuven-dec2026/"
   force = true
