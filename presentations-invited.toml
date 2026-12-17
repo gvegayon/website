@@ -294,3 +294,18 @@ announcement = 'https://www.networkscienceinstitute.org/talks/george-vega-yons'
 keywords = ['invitedtalk']
 video = 'https://www.youtube.com/watch?v=0L4njk8VvjQ'
 
+
+[talk-19-invited]
+entrytype = 'inproceedings'
+title = 'One Thing Leads to Another: Modeling Co-occurring and Sequential Behaviors with Exponential-Family Models'
+author = 'Vega Yon, George G.; Valente, Thomas W.; Kean, Jacob; Pugh, Mary Jo'
+year = '2026'
+month = '12'
+date = '2026-12-15'
+eventtitle = 'Seminar, KU Leuven'
+host = 'KU Leuven'
+location = 'Leuven, Belgium'
+talktype = 'invited talk'
+slides = 'https://ggvy.cl/slides/kuleuven-dec2026'
+repo = 'https://github.com/gvegayon/kuleuven-dec2026'
+keywords = ['invitedtalk']
