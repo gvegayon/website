@@ -19,7 +19,7 @@ include-in-header:
 ![](img/george-g-vega-yon-university-of-utah.webp){.home-band__portrait alt="Doctor George G. Vega Yon with Charles Darwin's sculpture at the British Museum"}
 
 ::: {.home-band__text}
-# George G. Vega Yon, Ph.D.
+# George G. Vega Yon, Ph.D. <a class="music-egg" href="https://www.ultimate-guitar.com/u/gvegayon" target="_blank" rel="noopener" title="I also play guitar: recordings on Ultimate Guitar" aria-label="I also play guitar: recordings on Ultimate Guitar"><i class="bi bi-music-note-beamed" aria-hidden="true"></i></a>
 
 [Associate Research Professor · Division of Epidemiology, University of Utah]{.home-band__role}
 

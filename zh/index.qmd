@@ -19,7 +19,7 @@ include-in-header:
 ![](../img/george-g-vega-yon-university-of-utah.webp){.home-band__portrait alt="George G. Vega Yon 博士与大英博物馆查尔斯·达尔文雕像"}
 
 ::: {.home-band__text}
-# George G. Vega Yon, Ph.D.
+# George G. Vega Yon, Ph.D. <a class="music-egg" href="https://www.ultimate-guitar.com/u/gvegayon" target="_blank" rel="noopener" title="我也弹吉他：Ultimate Guitar 上的录音" aria-label="我也弹吉他：Ultimate Guitar 上的录音"><i class="bi bi-music-note-beamed" aria-hidden="true"></i></a>
 
 [研究副教授 · 犹他大学流行病学系]{.home-band__role}
 
