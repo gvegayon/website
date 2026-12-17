@@ -237,6 +237,26 @@ body .quarto-title-block .quarto-title-banner h1.title {
 	letter-spacing: -0.02em;
 }
 
+/* Easter egg: a faint music note after the name, linking to the guitar
+   recordings on Ultimate Guitar. Small and muted until hovered. */
+.home-band h1 .music-egg {
+	display: inline-block;
+	margin-left: 0.15em;
+	font-size: 0.42em;
+	vertical-align: super;
+	color: var(--band-muted);
+	opacity: 0.55;
+	text-decoration: none;
+	transition: opacity 0.2s, color 0.2s, transform 0.2s;
+}
+
+.home-band h1 .music-egg:hover,
+.home-band h1 .music-egg:focus-visible {
+	opacity: 1;
+	color: var(--band-accent);
+	transform: rotate(-12deg) scale(1.15);
+}
+
 /* `p { color: var(--ink) }` is set site-wide, so every paragraph in the band
    names its colour rather than inheriting white. */
 .home-band__text p {
