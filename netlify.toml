@@ -1,4 +1,9 @@
 [[redirects]]
+  from = "duisterbelt2026"
+  to = "https://gvegayon.github.io/duisterbelt-2026/"
+  force = true
+  status = 301
+[[redirects]]
   from = "slides/kuleuven-dec2026"
   to = "https://gvegayon.github.io/kuleuven-dec2026/"
   force = true
