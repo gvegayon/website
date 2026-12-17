@@ -21,6 +21,7 @@ A chronological record of invited talks, conference presentations, workshops, an
 source("R/entries.R")
 source("R/html.R")
 source("R/i18n.R")
+source("R/people.R")
 source("R/talks.R")
 render_talk_timeline(
   read_entries(
@@ -28,6 +29,7 @@ render_talk_timeline(
     "presentations-conference.toml",
     "presentations-other.toml"
   ),
-  language = "en"
+  language = "en",
+  people   = read_people()
 )
 ```

@@ -4,7 +4,7 @@
 # filterable grid, and deliberately does not reuse render_item_grid() (see
 # R/cards.R) so it doesn't just look like a third card kind.
 #
-# Requires R/entries.R, R/html.R and R/i18n.R.
+# Requires R/entries.R, R/html.R, R/i18n.R and R/people.R.
 #
 # It reads nothing and writes nothing -- like R/cards.R, its functions take
 # entries (from read_entries()) and return/print strings.
@@ -80,7 +80,39 @@ talk_venue_html <- function(f) {
   sprintf('<em class="talk__venue">%s</em>', inner)
 }
 
-talk_card_html <- function(e, i18n) {
+# The co-authors as HTML: a name in people.toml with a `url` links to it,
+# with the affiliation as a tooltip, the same way authors_html() does on the
+# paper and software cards. Anyone not on the roster prints as plain text, so
+# the output matches talk_coauthors() whenever the roster has no match.
+talk_coauthors_html <- function(
+  f,
+  people = list(),
+  self   = SELF,
+  drop   = character(0)
+) {
+  nm <- parse_authors(f$author)
+  nm <- nm[!grepl(self, nm, fixed = TRUE)]
+  nm <- setdiff(nm, trimws(drop))
+  if (!length(nm)) return("")
+
+  parts <- vapply(nm, function(p) {
+    label <- one_author(sub("\\.$", "", p))
+    per <- match_person(p, people)
+    url <- if (is.null(per)) "" else (per$url %||% "")
+    if (!nzchar(url)) return(esc(label))
+    aff <- per$affiliation %||% ""
+    sprintf(
+      '<a class="author-link" href="%s" target="_blank" rel="noopener"%s>%s</a>',
+      esc(url),
+      if (nzchar(aff)) sprintf(' title="%s"', esc(aff)) else "",
+      esc(label)
+    )
+  }, character(1), USE.NAMES = FALSE)
+
+  join_authors(parts)
+}
+
+talk_card_html <- function(e, i18n, people = list()) {
   f <- e$fields
   type <- talk_type(e)
   links <- talk_links(f)
@@ -99,19 +131,32 @@ talk_card_html <- function(e, i18n) {
   # entries, so nothing downstream could show them.
   proxy <- talk_by_proxy(f)
   speaker <- if (proxy) talk_speaker_label(f) else ""
-  with <- talk_coauthors(f, drop = if (proxy) talk_speaker(f) else character(0))
+  with <- talk_coauthors_html(
+    f,
+    people = people,
+    drop   = if (proxy) talk_speaker(f) else character(0)
+  )
 
   # Each label is a template with one slot, so a language can put the name
   # wherever its grammar wants it.
-  byline <- function(tpl, slot, value, cls) {
-    gsub(slot, sprintf('<span class="%s">%s</span>', cls, esc(value)), esc(tpl), fixed = TRUE)
+  # `value` is plain text unless `html = TRUE` (the co-authors, which may
+  # carry roster links and arrive already escaped).
+  byline <- function(tpl, slot, value, cls, html = FALSE) {
+    if (!html) value <- esc(value)
+    gsub(slot, sprintf('<span class="%s">%s</span>', cls, value), esc(tpl), fixed = TRUE)
   }
   byline_bits <- c(
     if (nzchar(speaker)) {
       byline(i18n$talk_presented_by %||% "Presented by {name}", "{name}", speaker, "talk__speaker")
     },
     if (nzchar(with)) {
-      byline(i18n$talk_with %||% "with {names}", "{names}", with, "talk__coauthors")
+      byline(
+        i18n$talk_with %||% "with {names}",
+        "{names}",
+        with,
+        "talk__coauthors",
+        html = TRUE
+      )
     }
   )
   with_html <- if (length(byline_bits)) {
@@ -163,7 +208,11 @@ talk_card_html <- function(e, i18n) {
 
 # entries -> the full <section class="talks">...</section> block, printed as
 # a raw-HTML chunk (same convention as render_item_grid() in R/cards.R).
-render_talk_timeline <- function(entries, language = "en") {
+render_talk_timeline <- function(
+  entries,
+  language = "en",
+  people   = list()
+) {
   i18n <- get_i18n(language)
 
   cat("\n```{=html}\n")
@@ -218,7 +267,7 @@ render_talk_timeline <- function(entries, language = "en") {
     cat(sprintf('<span class="talks__yearcount">%d</span>', length(group)))
     cat('</div>')
     cat('<ul class="talks__items">')
-    for (e in group) cat(talk_card_html(e, i18n))
+    for (e in group) cat(talk_card_html(e, i18n, people = people))
     cat('</ul>')
     cat('</li>')
   }

@@ -21,6 +21,7 @@ Un registro cronológico de charlas invitadas, presentaciones en congresos, tall
 source("../R/entries.R")
 source("../R/html.R")
 source("../R/i18n.R")
+source("../R/people.R")
 source("../R/talks.R")
 render_talk_timeline(
   read_entries(
@@ -28,7 +29,8 @@ render_talk_timeline(
     "../presentations-conference.toml",
     "../presentations-other.toml"
   ),
-  language = "es"
+  language = "es",
+  people   = read_people()
 )
 ```
 

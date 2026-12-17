@@ -525,3 +525,15 @@ photo = 'img/people/rosenblatt.jpg'
 name = 'Piombo, Sarah'
 url = 'https://sarahpiombo.com/'
 photo = 'img/people/piombo.jpg'
+
+# Coauthors on the KU Leuven Dec 2026 egocentric ERGMs talk
+# (presentations-invited.toml); affiliations from that deck's title slide.
+[severijns]
+name = 'Severijns, Rosaly'
+url = 'https://feb.kuleuven.be/BEE/team/personal-pages/rosaly-severijns'
+affiliation = 'KU Leuven'
+
+[vandenbroek]
+name = 'van den Broek, Nina'
+url = 'https://ninavandenbroek.com/'
+affiliation = 'Radboud University'
